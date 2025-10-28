@@ -1,0 +1,46 @@
+## Carpetas de Compilación y Output ##
+#####################################
+
+# Binarios de compilación (Release, Debug, etc.)
+[Bb]in/
+[Oo]bj/
+
+# Paquetes NuGet
+*.nupkg
+# Archivos de caché de NuGet
+.nuget/packages/
+
+# Archivos de publicación/deploy
+*/publish/
+*/temp.publish/
+
+## Archivos de Solución y Usuario ##
+###################################
+
+# Archivos de configuración de usuario/entorno
+*.user
+*.suo
+*.sln.docstates
+
+# VS Code - Configuración de compilación y caché
+.vscode/
+
+## Archivos Temporales y Logs ##
+###############################
+
+# Archivos temporales de VS
+[Tt]emp/
+[Ll]ogs/
+*.log
+
+# -----------------------------------------------------------------------------
+# Excepciones Específicas del Contexto del Proyecto
+# -----------------------------------------------------------------------------
+
+# Archivos de proyecto (¡MANTENER!)
+!*.csproj
+!*.sln
+!README.md
+
+# Archivos de código (¡MANTENER!)
+!*.cs
